@@ -1,0 +1,9 @@
+.venv/
+GenAI_ESE/models/
+GenAI_ESE/data/*.xml
+GenAI_ESE/data/breastmnist*
+GenAI_ESE/outputs/tb_logs/
+__pycache__/
+.ipynb_checkpoints/
+
+GenAI_ESE/**/*.ipynb

@@ -1,0 +1,21 @@
+# Python 3.10, 3.11 or 3.12 (TensorFlow does not support newer versions yet)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+tensorflow
+transformers
+diffusers
+accelerate
+datasets
+medmnist
+gradio
+imageio
+scikit-learn
+scipy
+pandas
+matplotlib
+beautifulsoup4
+requests
+joblib
+pillow
+tensorboard
+ipykernel
