@@ -1,0 +1,281 @@
+{
+  "corpus": {
+    "total": 1564,
+    "medlineplus": 1509,
+    "own": 55,
+    "train": 1251,
+    "val": 156,
+    "test": 157
+  },
+  "tokenisation": {
+    "mean": {
+      "words": 14.42,
+      "GPT-2 BPE": 17.71,
+      "BERT WordPiece": 18.14
+    },
+    "50%": {
+      "words": 13.0,
+      "GPT-2 BPE": 16.0,
+      "BERT WordPiece": 16.0
+    },
+    "std": {
+      "words": 7.79,
+      "GPT-2 BPE": 9.53,
+      "BERT WordPiece": 9.88
+    },
+    "max": {
+      "words": 60.0,
+      "GPT-2 BPE": 72.0,
+      "BERT WordPiece": 79.0
+    },
+    "tokens per word": {
+      "words": 1.0,
+      "GPT-2 BPE": 1.229,
+      "BERT WordPiece": 1.258
+    }
+  },
+  "decoding": [
+    {
+      "method": "greedy",
+      "distinct-2": 0.682,
+      "repetition rate": 0.249,
+      "avg words": 32.0
+    },
+    {
+      "method": "my_sampler(T=0.5)",
+      "distinct-2": 0.845,
+      "repetition rate": 0.075,
+      "avg words": 26.6
+    },
+    {
+      "method": "my_sampler(T=1.0)",
+      "distinct-2": 0.949,
+      "repetition rate": 0.019,
+      "avg words": 32.2
+    },
+    {
+      "method": "my_sampler(T=1.5)",
+      "distinct-2": 0.951,
+      "repetition rate": 0.005,
+      "avg words": 33.2
+    },
+    {
+      "method": "library top-p",
+      "distinct-2": 0.981,
+      "repetition rate": 0.0,
+      "avg words": 23.8
+    }
+  ],
+  "perplexity": {
+    "before": 34.81,
+    "after": 11.9,
+    "per_epoch": [
+      12.48,
+      11.9
+    ]
+  },
+  "bert_block_means": {
+    "real-base": 0.6600000262260437,
+    "real-finetuned": 0.6539999842643738,
+    "real-real": 0.6639999747276306
+  },
+  "novelty": {
+    "mean_cos_base": 0.8730000257492065,
+    "mean_cos_ft": 0.8920000195503235,
+    "n_possible_copies": 0
+  },
+  "domain_clf": {
+    "test_acc": 0.994,
+    "n_train": 1280,
+    "n_test": 320,
+    "on_domain_rate": {
+      "base GPT-2": 1.0,
+      "fine-tuned GPT-2": 1.0
+    }
+  },
+  "images": {
+    "n_train_used": 546,
+    "requested_N": 900,
+    "class_counts": {
+      "train": [
+        147,
+        399
+      ],
+      "val": [
+        21,
+        57
+      ],
+      "test": [
+        42,
+        114
+      ]
+    }
+  },
+  "gan": [
+    {
+      "images": "real",
+      "diversity": 13.6556,
+      "sharpness": 0.0231
+    },
+    {
+      "images": "FC GAN",
+      "diversity": 9.2581,
+      "sharpness": 0.2125
+    },
+    {
+      "images": "DCGAN",
+      "diversity": 13.0084,
+      "sharpness": 0.0234
+    }
+  ],
+  "gan_final_epoch": {
+    "epoch": 300.0,
+    "D_loss": 1.37,
+    "G_loss": 0.86,
+    "D(x)": 0.43,
+    "D(G(z))": 0.423
+  },
+  "vae_final": {
+    "epoch": 150.0,
+    "total": 577.167,
+    "recon": 567.089,
+    "KL": 5.039
+  },
+  "vae_vs_dcgan": [
+    {
+      "images": "real",
+      "diversity": 13.6556,
+      "sharpness": 0.0231
+    },
+    {
+      "images": "DCGAN",
+      "diversity": 13.0084,
+      "sharpness": 0.0234
+    },
+    {
+      "images": "VAE",
+      "diversity": 9.6763,
+      "sharpness": 0.0007
+    }
+  ],
+  "twist": {
+    "frames_one_way": 24,
+    "frames_total": 48,
+    "gif": "/content/drive/MyDrive/GenAI_ESE/outputs/twist2_latent_walk.gif"
+  },
+  "diffusion": {
+    "T": 250,
+    "schedule": "linear",
+    "sqrt_abar_T_standard": 0.28231639049950236,
+    "sqrt_abar_T_scaled": 0.005713500796788887
+  },
+  "sd": {
+    "n_images": 20,
+    "blocked": 7
+  },
+  "cnn": {
+    "test_acc": 0.763,
+    "balanced_acc": 0.582,
+    "majority_baseline": 0.731
+  },
+  "generated_eval": [
+    {
+      "source": "real test",
+      "n": 156,
+      "% predicted malignant": 7.1,
+      "mean confidence": 0.794,
+      "class accuracy": 0.763
+    },
+    {
+      "source": "DCGAN",
+      "n": 200,
+      "% predicted malignant": 12.5,
+      "mean confidence": 0.754,
+      "class accuracy": "n/a (unconditional)"
+    },
+    {
+      "source": "VAE (class-conditional)",
+      "n": 200,
+      "% predicted malignant": 1.0,
+      "mean confidence": 0.845,
+      "class accuracy": 0.51
+    },
+    {
+      "source": "Stable Diffusion",
+      "n": 20,
+      "% predicted malignant": 35.0,
+      "mean confidence": 0.889,
+      "class accuracy": 0.55
+    }
+  ],
+  "sd_acc_by_setting": [
+    {
+      "guidance": 3.0,
+      "steps": 25,
+      "correct": 0.4
+    },
+    {
+      "guidance": 3.0,
+      "steps": 50,
+      "correct": 0.4
+    },
+    {
+      "guidance": 7.5,
+      "steps": 25,
+      "correct": 0.6
+    },
+    {
+      "guidance": 7.5,
+      "steps": 50,
+      "correct": 0.8
+    }
+  ],
+  "copying": {
+    "threshold": 0.324,
+    "flagged": 0,
+    "mean_dist_by_source": {
+      "DCGAN": 3.9189999103546143,
+      "SD": 5.723999977111816,
+      "VAE": 2.806999921798706
+    },
+    "real_test_mean": 2.813
+  },
+  "refiner_v2": [
+    {
+      "test set": "held-out (template)",
+      "v1 has visual terms": 0.0,
+      "v1 consistency": NaN,
+      "v2 has visual terms": 1.0,
+      "v2 consistency": 0.932
+    },
+    {
+      "test set": "novel phrasing",
+      "v1 has visual terms": 0.0,
+      "v1 consistency": NaN,
+      "v2 has visual terms": 1.0,
+      "v2 consistency": 0.625
+    }
+  ],
+  "cnn_threshold": {
+    "T_best": 0.29,
+    "auc": 0.74,
+    "table": [
+      {
+        "index": "default 0.5",
+        "threshold": 0.5,
+        "accuracy": 0.763,
+        "balanced accuracy": 0.582,
+        "malignant recall": 0.19,
+        "benign recall": 0.974
+      },
+      {
+        "index": "tuned on validation",
+        "threshold": 0.29,
+        "accuracy": 0.731,
+        "balanced accuracy": 0.665,
+        "malignant recall": 0.524,
+        "benign recall": 0.807
+      }
+    ]
+  }
+}

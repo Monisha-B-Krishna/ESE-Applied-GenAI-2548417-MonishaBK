@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "class": "benign",
+    "seed_text": "A benign breast lesion seen on ultrasound",
+    "prompt": "A benign breast lesion seen on ultrasound can cause a lot of problems for your provider, oval well-circumscribed smooth-margined lesion, grayscale B-mode breast ultrasound scan, medical education illustration, speckle texture, dark background, high detail"
+  },
+  {
+    "id": 2,
+    "class": "benign",
+    "seed_text": "A simple fluid-filled breast cyst on ultrasound",
+    "prompt": "A simple fluid-filled breast cyst on ultrasound can cause pain and discomfort in the breast, oval well-circumscribed smooth-margined lesion, grayscale B-mode breast ultrasound scan, medical education illustration, speckle texture, dark background, high detail"
+  },
+  {
+    "id": 3,
+    "class": "benign",
+    "seed_text": "A normal breast ultrasound image shows",
+    "prompt": "A normal breast ultrasound image shows the breast, ovaries, and breast tissue, oval well-circumscribed smooth-margined lesion, grayscale B-mode breast ultrasound scan, medical education illustration, speckle texture, dark background, high detail"
+  },
+  {
+    "id": 4,
+    "class": "malignant",
+    "seed_text": "A malignant breast tumour seen on ultrasound",
+    "prompt": "A malignant breast tumour seen on ultrasound can be very serious, irregular hypoechoic mass with spiculated, unclear margins, grayscale B-mode breast ultrasound scan, medical education illustration, speckle texture, dark background, high detail"
+  },
+  {
+    "id": 5,
+    "class": "malignant",
+    "seed_text": "Breast cancer on an ultrasound image appears",
+    "prompt": "Breast cancer on an ultrasound image appears to be benign, but there are other complications, including: A lump in the breast that is hard to see, irregular hypoechoic mass with spiculated, unclear margins, grayscale B-mode breast ultrasound scan, medical education illustration, speckle texture, dark background, high detail"
+  }
+]

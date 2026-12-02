@@ -1,0 +1,6 @@
+method,distinct-2,repetition rate,avg words
+greedy,0.682,0.249,32.0
+my_sampler(T=0.5),0.845,0.075,26.6
+my_sampler(T=1.0),0.949,0.019,32.2
+my_sampler(T=1.5),0.951,0.005,33.2
+library top-p,0.981,0.0,23.8

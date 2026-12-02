@@ -1,0 +1,16 @@
+term,GPT-2 pieces,n_GPT2,BERT pieces,n_BERT
+mammogram,"['Ġmamm', 'ogram']",2,"['ma', '##mm', '##og', '##ram']",4
+mammography,"['Ġmamm', 'ography']",2,"['ma', '##mm', '##ography']",3
+ultrasound,['Ġultrasound'],1,['ultrasound'],1
+hypoechoic,"['Ġhyp', 'oe', 'cho', 'ic']",4,"['h', '##yp', '##oe', '##cho', '##ic']",5
+fibroadenoma,"['Ġfib', 'road', 'en', 'oma']",4,"['fi', '##bro', '##ade', '##no', '##ma']",5
+mastectomy,"['Ġmast', 'ectomy']",2,"['mast', '##ect', '##omy']",3
+lumpectomy,"['Ġlum', 'pect', 'omy']",3,"['lump', '##ect', '##omy']",3
+chemotherapy,['Ġchemotherapy'],1,['chemotherapy'],1
+biopsy,"['Ġbi', 'opsy']",2,"['bio', '##psy']",2
+malignant,"['Ġmal', 'ignant']",2,"['mali', '##gnant']",2
+benign,['Ġbenign'],1,['benign'],1
+carcinoma,"['Ġcarcin', 'oma']",2,"['car', '##cino', '##ma']",3
+metastasis,"['Ġmetast', 'asis']",2,"['meta', '##sta', '##sis']",3
+estrogen,['Ġestrogen'],1,"['est', '##rogen']",2
+radiation,['Ġradiation'],1,['radiation'],1

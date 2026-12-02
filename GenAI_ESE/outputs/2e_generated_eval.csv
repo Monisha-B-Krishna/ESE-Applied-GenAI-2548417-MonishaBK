@@ -1,0 +1,5 @@
+source,n,% predicted malignant,mean confidence,class accuracy
+real test,156,7.1,0.794,0.763
+DCGAN,200,12.5,0.754,n/a (unconditional)
+VAE (class-conditional),200,1.0,0.845,0.51
+Stable Diffusion,20,35.0,0.889,0.55
